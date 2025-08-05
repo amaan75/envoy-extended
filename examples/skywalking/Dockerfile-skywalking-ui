@@ -1,1 +1,1 @@
-FROM apache/skywalking-ui:latest@sha256:3c7f7225d0512fcb8ea96a0e8820e1752b99ee3a651b33fd4a69ead629de3b1d
+FROM apache/skywalking-ui:latest@sha256:0184e60a5325b441059b229179764a9e96f7644602d74478e60a51f3f3f34229
