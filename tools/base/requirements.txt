@@ -394,15 +394,17 @@ clang-format==14.0.6 \
     --hash=sha256:d7c1c5e404c58e55f0170f01b3c5611dce6c119e62b5d1020347e0ad97d5a047 \
     --hash=sha256:dbfd60528eb3bb7d7cfe8576faa70845fbf93601f815ef75163d36606e87f388
     # via -r requirements.in
-clang-tidy==14.0.6 \
-    --hash=sha256:02bce40a56cc344e20d2f63bef6b85acf9837954559e0091804d6e748dfc0359 \
-    --hash=sha256:173a757415108095b541eb9a2d0c222d41f5624e7bb5b98772476957228ce2c7 \
-    --hash=sha256:4635f6553f9e3eb7a81fec29d15e4e70b49c1780f31a17550c11007fc9bba4b3 \
-    --hash=sha256:5b56edb6b7215eb79fede7ab8a4f9b94454bdfe1091d026acc1afdc7696abb68 \
-    --hash=sha256:7f75eb4839dc996dea494a07814b3a70200be75bc7d9acb54d3d5916f24bcd8d \
-    --hash=sha256:c9ffcb91f17ee920fdd7a83f30484f3cb4c183f7b490d092373e4a6f2c82729d \
-    --hash=sha256:d595b8e9a155d63b6b9dec0afa62725590626c9f0e945c3d9e448a28e0082b39 \
-    --hash=sha256:fef62fb706adccef94128761ca0796973a196e2d60fb938a312cfa2bc59730bd
+clang-tidy==21.1.0 \
+    --hash=sha256:04ffb7f47ac112c4d70be3bad8025de9e516b0e3b6cdbd34ff31542ca4abacad \
+    --hash=sha256:05d01c376b5dcf2d7d13ab1c6a6baab99c3de742b4bef0bfa18c724ada2ff797 \
+    --hash=sha256:4bfa8b9a6806fe216ea53927f1fbfde785a0f787b1c592ab8bddcb57f38d30be \
+    --hash=sha256:4c7768c357db8e75adab3db51f0b8ec2c4a4be431af6b2246f91952773dbcbf3 \
+    --hash=sha256:622eacdbcc9794abf4bb941afb72d5f16fb5ea784daf7ef0115278e287c29012 \
+    --hash=sha256:8c66f6c2a5be0fff1a7b6a73d6a1dfa72b849f8e1181a50a73ff98097b434858 \
+    --hash=sha256:aa83b1cdf8f40b1ae72f2f8e918205d428d04b22c1895b5f5ceaee1a3d5f3de8 \
+    --hash=sha256:c35f4f238a54e5cd7536ee25d22da0311a2eaac57a1ac3dc65e2884b3083b4c6 \
+    --hash=sha256:c368c2070f77cd57cb9248e17746cf778696d3664386d8b76be47a0019716f8d \
+    --hash=sha256:c5ea86c86d1f87435739624134e1b70ab3181b070277c4a0f682790928de166c
     # via -r requirements.in
 colorama==0.4.6 \
     --hash=sha256:08695f5cb7ed6e0531a20572697297273c47b8cae5a63ffc6d6ed5c201be6e44 \
@@ -691,9 +693,7 @@ google-apitools==0.5.32 \
 google-auth[aiohttp]==2.26.1 \
     --hash=sha256:2c8b55e3e564f298122a02ab7b97458ccfcc5617840beb5d0ac757ada92c9780 \
     --hash=sha256:54385acca5c0fbdda510cd8585ba6f3fcb06eeecf8a6ecca39d3ee148b092590
-    # via
-    #   google-auth
-    #   gsutil
+    # via gsutil
 google-reauth==0.1.1 \
     --hash=sha256:cb39074488d74c8853074dde47368bbf8f739d4a4338b89aab696c895b6d8368 \
     --hash=sha256:f9f6852a55c2c5453d581cd01f3d1278e86147c03d008409800390a834235892
@@ -1038,7 +1038,6 @@ pyjwt[crypto]==2.8.0 \
     # via
     #   gidgethub
     #   pygithub
-    #   pyjwt
 pylsqpack==0.3.18 \
     --hash=sha256:005ddce84bdcbf5c3cf99f764504208e1aa0a91a8331bf47108f2708f2a315e6 \
     --hash=sha256:06e1bbe47514b83cd03158e5558ef8cc44f578169c1820098be9f3cc4137f16a \
